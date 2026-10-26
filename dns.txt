@@ -22,8 +22,9 @@ addons.mozilla.org
 ade.googlesyndication.com
 adsense.com
 ai.pku.edu.cn
-ajwvhvgo.apicdn.sanity.io
 ajax.googleapis.com
+ajwvhvgo.apicdn.sanity.io
+albergueweb.uva.es
 alivc-demo-cms.alicdn.com
 amzn.asia
 ant.design
@@ -72,6 +73,7 @@ bsky.app
 career.atcoder.jp
 career.huawei.com
 carrier.huawei.com
+casinovulkan24-online.pro
 ccf.scratchoj.com
 cct.google
 cdblp.ruc.edu.cn
@@ -83,9 +85,9 @@ cdn.jsdelivr.net
 cdn.luogu.com.cn
 cdn.menci.xyz
 cdn.prod.website-files.com
+cdn.sanity.io
 cdn.thedesigninspiration.com
 cdn.uoj.ac
-cdn.sanity.io
 cdn.uptimerobot.com
 cdn.user.blog.st-hatena.com
 cdn.vjudge.net.cn
@@ -94,7 +96,6 @@ cdnjs.baoshuo.ren
 cdnjs.cloudflare.com
 cdoj.site
 celia.consumer.huawei.com
-chakra.sh
 challenges.cloudflare.com
 chatbot.aliyuncs.com
 chrome.google.com
@@ -204,6 +205,7 @@ github-cloud.s3.amazonaws.com
 github.blog
 github.com
 github.githubassets.com
+githubuniverse.com
 goat.kilonova.ro
 goatcounter.toph.co
 googleads.g.doubleclick.net
@@ -352,15 +354,14 @@ poj.org
 popper.js.org
 px.ads.linkedin.com
 px4.ads.linkedin.com
-python.microbit.org
 python-simulator.usermbit.org
+python.microbit.org
 qdacm.openjudge.cn
 qoj.ac
 rainbow-sjy.blog.uoj.ac
 react.dev
 reactjs.org
 reactrouter.com
-reg.360uu.com
 releases.jquery.com
 relint.uva.es
 res.hc-cdn.com
@@ -398,6 +399,7 @@ sns-video-qn.xhscdn.com
 sns-webpic-qc.xhscdn.com
 socialimpact.github.com
 solar.huawei.com
+sqex.to
 sso.passport.yandex.ru
 stackoverflow.com
 stackpath.bootstrapcdn.com
@@ -510,10 +512,10 @@ www.amazon.co.jp
 www.apache.org
 www.axureshow.com
 www.beian.gov.cn
+www.biligame.com
 www.bootstraptoggle.com
 www.ccf.org.cn
 www.cgfan.com
-www.chakra.sh
 www.changyan.com
 www.citadel.com
 www.cloudflare.com
@@ -539,7 +541,6 @@ www.google.cn
 www.google.co.jp
 www.google.com
 www.google.com.hk
-www.googleadservices.com
 www.googletagmanager.com
 www.hackerrank.com
 www.hatena.ne.jp
@@ -570,7 +571,6 @@ www.merchant-center-analytics.goog
 www.mxoj.net
 www.noi.cn
 www.nowcoder.com
-www.oiioii.art
 www.oiioii.tv
 www.opera.com
 www.patreon.com
@@ -582,6 +582,7 @@ www.scanv.com
 www.scratchoj.com
 www.spoj.com
 www.spreadfirefox.com
+www.square-enix.com
 www.stem86.com
 www.support.hackerrank.com
 www.techbuy.in

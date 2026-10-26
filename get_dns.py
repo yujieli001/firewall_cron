@@ -119,6 +119,7 @@ URLS = (
     "https://vjudge.net/article/5268",
     ["https://oj.wlhcode.com","lyj","nbyg2004"],
     "https://www.wlhcode.com",
+    "https://bigcodeforce.cn",
     "https://python.microbit.org/v/3",
     "https://python.microbit.org/v/3/ideas",
     "https://python.microbit.org/v/3/api",
