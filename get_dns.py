@@ -132,12 +132,25 @@ URLS = (
     "https://codeforces.com/problemset/problem/2276/G",
     ["https://cspsjtest.noi.cn/","yujieli","nbyg2004"],
     "https://www.noi.cn",
+    "https://icpc.hznu.edu.cn",
+    "https://ceic.kpcb.org.cn",
+    "https://www.xinyoudui.com",
     ["https://gesp.ccf.org.cn","李玉杰","nbyg2004"],
     "https://www.lanqiaoqingshao.cn",
     "https://www.zhixue.com/login.html",
     ["https://atcoder.jp","yujieli","nbyg2004"],
     "https://atcoder.jp/contests/arc233",
     "https://atcoder.jp/ranking",
+    # 腾讯会议
+    "https://meeting.tencent.com",
+    "https://meeting.tencent.com/download/",
+    "https://wemeet.qq.com",
+    # ChatGPT 网页版(被墙, 需 --proxy)
+    "https://chatgpt.com",
+    "https://chat.openai.com",
+    "https://auth.openai.com",
+    "https://files.openai.com",
+    "https://realtime.chatgpt.com",
 )
 
 HEADERS = {

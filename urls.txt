@@ -20,6 +20,7 @@ https://vjudge.net/workbook
 https://vjudge.net/article/5268
 https://oj.wlhcode.com lyj nbyg2004
 https://www.wlhcode.com
+https://bigcodeforce.cn
 https://python.microbit.org/v/3
 https://python.microbit.org/v/3/ideas
 https://python.microbit.org/v/3/api
@@ -30,9 +31,20 @@ https://codeforces.com/problemset
 https://codeforces.com/problemset/problem/2276/G
 https://cspsjtest.noi.cn/ yujieli nbyg2004
 https://www.noi.cn
+https://icpc.hznu.edu.cn
+https://ceic.kpcb.org.cn
+https://www.xinyoudui.com
 https://gesp.ccf.org.cn 李玉杰 nbyg2004
 https://www.lanqiaoqingshao.cn
 https://www.zhixue.com/login.html
 https://atcoder.jp yujieli nbyg2004
 https://atcoder.jp/contests/arc233
 https://atcoder.jp/ranking
+https://meeting.tencent.com
+https://meeting.tencent.com/download/
+https://wemeet.qq.com
+https://chatgpt.com
+https://chat.openai.com
+https://auth.openai.com
+https://files.openai.com
+https://realtime.chatgpt.com
